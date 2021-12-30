@@ -1,6 +1,6 @@
 # Bitcoin
 
-[Original white paper](https://bitcoin.org/bitcoin.pdf)
+Bitcoin white paper: [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf)
 
 [Bitcoin core](https://github.com/bitcoin/bitcoin)
 
@@ -16,6 +16,8 @@ Privacy, IEEE Computer Society, pages 122-133, April 1980)](http://www.merkle.co
 # Ethereum
 
 # Solana
+
+Solana white paper: [Solana: A new architecture for a high performance blockchain v0.8.13](https://solana.com/solana-whitepaper.pdf)
 
 [Solana source code](https://github.com/solana-labs/solana)
 
