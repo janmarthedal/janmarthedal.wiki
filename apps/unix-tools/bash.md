@@ -1,0 +1,20 @@
+## for loop
+
+### value list
+
+```bash
+for i in 1 2 3
+do
+	echo "i=$i"
+done
+```
+
+### sequence of numbers
+
+```bash
+for i in $(seq 1 10)
+do
+	echo "i=$i"
+done
+```
+
