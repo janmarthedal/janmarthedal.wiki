@@ -21,7 +21,14 @@ git pull --ff-only
     path = ~/some-folder/.gitconfig
 ```
 
+### diff against latest stash
+
+```
+git stash show -p
+```
+
 ### Other
 
 [Amend specific commit](https://stackoverflow.com/a/1186549/212069)
+
 [Revert multiple commits in one commit](https://stackoverflow.com/a/1470452/212069)
