@@ -27,6 +27,18 @@ git pull --ff-only
 git stash show -p
 ```
 
+### Fetch a different branch
+
+General syntax:
+```
+git fetch <remote> <src>:<dst>
+```
+
+For instance:
+```
+git fetch origin main:main
+```
+
 ### Other
 
 [Amend specific commit](https://stackoverflow.com/a/1186549/212069)
