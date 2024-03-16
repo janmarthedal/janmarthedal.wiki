@@ -5,7 +5,7 @@
 ```bash
 for i in 1 2 3
 do
-	echo "i=$i"
+    echo "i=$i"
 done
 ```
 
@@ -14,7 +14,14 @@ done
 ```bash
 for i in $(seq 1 10)
 do
-	echo "i=$i"
+    echo "i=$i"
 done
 ```
 
+### loop through lines of file
+
+```bash
+while read p; do
+    echo $p
+done <some-file.txt
+```
