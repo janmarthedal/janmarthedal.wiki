@@ -1,11 +1,10 @@
-## Modes
-
-To normal mode: `ESC`
-
-From normal mode:
-- Insert mode: `i`
-
 ## Normal mode
+
+Change mode:
+- Insert: `i`
+- Visual: `v`
+- Visual line: `V`
+- Command: `:`
 
 Move the cursor
 - Move one character left: `h`, `j`, `k`, `l`: left, down, up, right
