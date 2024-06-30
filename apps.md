@@ -20,4 +20,5 @@
 - [[jq]]
 - [[mssql]]
 - [[postgres]]
+- [[vim]]
 - [[xsv]]
