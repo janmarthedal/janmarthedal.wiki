@@ -4,6 +4,7 @@
 
 - [[bash]]
 - [[curl]]
+- [[dd]]
 - [[diff]]
 - [[find]]
 - [[ls]]
