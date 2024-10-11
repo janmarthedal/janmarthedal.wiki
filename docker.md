@@ -5,6 +5,11 @@ Remove all containers that have exited ([link](https://docs.docker.com/reference
 docker ps --filter status=exited -q | xargs docker rm
 ```
 
+Remove all dangling images:
+```bash
+docker images -f "dangling=true" -q | xargs docker rmi
+```
+
 ## Running common services
 
 Local postgres server:
