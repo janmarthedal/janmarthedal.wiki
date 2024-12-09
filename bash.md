@@ -18,6 +18,14 @@ do
 done
 ```
 
+Zero-padding numbers:
+```bash
+for i in $(seq -f "%02g" 1 10)
+do
+    echo "i=$i"
+done
+```
+
 ### loop through lines of file
 
 ```bash
