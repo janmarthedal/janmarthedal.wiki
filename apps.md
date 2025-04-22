@@ -11,6 +11,7 @@
 - [[ps]]
 - [[sed]]
 - [[tr]]
+- [[xclip]]
 
 ## Other
 
